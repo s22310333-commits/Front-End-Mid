@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "name": "Valentino Milano Gufron",
+    "title": "Sarjana Komputer",
+    "bio": "Frontend Developer yang fokus membangun pengalaman web cepat, modern, dan responsif dengan React & Tailwind.",
+    "email": "email.anda@example.com",
+    "github": "https://github.com/usernameanda",
+    "linkedin": "https://linkedin.com/in/usernameanda",
+    "avatarUrl": "https://via.placeholder.com/150"
+  },
+  "experience": [
+    {
+      "id": 1,
+      "title": "Frontend Developer",
+      "company": "BANK BCA",
+      "period": "1 Jan 2023 - 19 Nov 2025 ",
+      "responsibilities": [
+        "Mengembangkan dan mengoptimalkan fitur frontend berbasis React untuk meningkatkan performa dan pengalaman pengguna."
+        
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Junior Developer",
+      "company": "Startup Maju",
+      "period": "15 Jun 2022 - 24 Des 2022",
+      "responsibilities": [
+        "Berkontribusi pada tugas-tugas sederhana seperti UI fixes dan penyesuaian komponen juga Menggunakan Git untuk branching, commit, dan pull request dalam workflow tim."
+        
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Aplikasi Manajemen Tugas",
+      "description": "Aplikasi web untuk mengelola tugas harian, dibangun dengan React dan Firebase.",
+      "repoUrl": "https://github.com/...",
+      "liveUrl": "https://..."
+    },
+    {
+      "id": 2,
+      "title": "Website Portofolio V1",
+      "description": "Versi pertama website portofolio saya menggunakan HTML & CSS murni.",
+      "repoUrl": "https://github.com/...",
+      "liveUrl": "https://..."
+    }
+  ],
+  "skills": [
+    { "id": 1, "name": "React" },           
+    { "id": 2, "name": "JavaScript (ES6+)" },
+    { "id": 3, "name": "Tailwind CSS" },
+    { "id": 4, "name": "HTML5 & CSS3" },
+    { "id": 5, "name": "Git & GitHub" }
+  ]
+}
